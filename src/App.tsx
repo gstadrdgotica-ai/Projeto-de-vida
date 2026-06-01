@@ -10,7 +10,6 @@ import { notificationService } from './notificationService';
 import { isSupabaseConfigured } from './supabaseClient';
 
 // Components
-import SupabaseStatus from './components/SupabaseStatus';
 import GoalCard from './components/GoalCard';
 import GoalForm from './components/GoalForm';
 import ProgressDashboard from './components/ProgressDashboard';
@@ -412,9 +411,6 @@ export default function App() {
       {/* CORPO DA APLICAÇÃO */}
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-6 space-y-6" id="app-main-content">
         
-        {/* WIDGET STATUS BANCO DE DADOS SUPABASE */}
-        <SupabaseStatus onSyncComplete={loadAllData} />
-
         {/* TOAST FLUTUANTE DE INFORMAÇÕES DE SUCESSO */}
         <AnimatePresence>
           {toastMessage && (
