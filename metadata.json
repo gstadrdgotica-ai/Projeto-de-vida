@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Metas Pessoais",
+  "description": "Sistema de gerenciamento de metas pessoais com gráficos interativos de progresso, rotina de notificações virtuais e sincronização automática com o Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
